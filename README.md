@@ -14,19 +14,6 @@ I’m pursuing a degree in Internet Programming at **IFSul**, with expected grad
 
 At **Provincial Sistemas de Segurança**, I work on the company’s web platform and internal tools for security service operations. My work has included application features for managing installations and maintenance, as well as alert tracking and ticket workflows.
 
-### Operations management platform — case study
-
-I’m preparing a public, fictionalized case study to explain the engineering challenges and solutions behind this kind of work. It will be an independently built sample with synthetic data—not the company application or its source code.
-
-The case study can cover:
-
-- Organizing installation and maintenance workflows
-- Tracking operational alerts and support tickets
-- Designing APIs and data structures for clear, maintainable workflows
-- Applying access controls and validation to protect operational data
-
-**Privacy:** The public sample will not contain company source code, customer or employee information, production screenshots, internal URLs, credentials, or real operational data. Any public description of my professional work will be limited to information approved for sharing.
-
 ## What I’m learning
 
 Software architecture, web development best practices, and building end-to-end applications with Node.js, JavaScript, REST APIs, and MySQL.
